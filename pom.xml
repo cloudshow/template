@@ -6,8 +6,13 @@
 
     <groupId>io.github.cloudshow</groupId>
     <artifactId>template</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <version>${revision}</version>
     <packaging>pom</packaging>
+    <modules>
+        <module>concurrency-device</module>
+        <module>concurrency-profile</module>
+        <module>concurrency-faceset</module>
+    </modules>
 
     <properties>
         <revision>1.0.0-snapshot</revision>
